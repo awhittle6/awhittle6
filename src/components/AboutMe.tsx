@@ -54,12 +54,14 @@ const AboutMe = () => {
             viewport={{ once: true }}
             className="text-lg text-white/60 leading-relaxed max-w-xl"
           >
-            Founder and engineer with 5+ years building AI-driven products end to end. I
-            co-founded WYEA, a legal technology firm building verified, grounded AI systems for
-            law practices, and serve as Principal ML/AI Engineer at VybeOS, the AI-native
-            creative operating system for modern brands. Before that: engineering through
-            Autopilot&rsquo;s growth from a $20M to a $100M valuation, co-founding Real Hire to
-            10,000+ users and $300K in seed funding, and ML frameworks at Wells Fargo.
+            Founder and engineer with 5+ years building AI-driven products end to end. I am
+            the CEO and co-founder of WYEA, a principal-led services firm for the insurance and
+            reinsurance industry. We check the collateral, commissions, MGA terms and deadlines
+            in reinsurance and MGA contracts against the client&rsquo;s records. Before that:
+            Principal AI/ML Engineer at VybeOS, the AI-native creative operating system for
+            modern brands, engineering through Autopilot&rsquo;s growth from a $20M to a $100M
+            valuation, founding engineer at Real Hire as it reached 10,000+ users and $300K in
+            seed funding, and ML frameworks at Wells Fargo.
           </motion.p>
 
           <div className="space-y-3">

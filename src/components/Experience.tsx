@@ -15,23 +15,22 @@ interface ExperienceItem {
 const experiences: ExperienceItem[] = [
   {
     company: "WYEA",
-    position: "Co-Founder & Principal Engineer",
+    position: "CEO & Co-Founder",
     location: "Orange County, CA",
-    duration: "2026 - Present",
+    duration: "Jun 2026 - Present",
     current: true,
     website: "https://wyea.ai",
     highlights: [
-      "Co-founded WYEA and took it from zero to live production deployments at multiple California law firms — each firm on its own isolated instance, integrated with its own document management and identity systems",
-      "Eliminated AI hallucination from legal output with a verified-citation architecture: every assertion is grounded in an exact quote from a source document or flagged as unverifiable, so nothing unsupported ever reaches an attorney",
-      "Cut days of manual litigation work to minutes for California civil practice — discovery responses, motion drafting, and filing packages generated with per-statute checks that catch defects before anything is served or filed"
+      "Co-founded WYEA, a principal-led services firm for the insurance and reinsurance industry. We work with fronting carriers, reinsurers, MGAs and program administrators",
+      "We check the collateral, commissions, MGA terms and deadlines in reinsurance and MGA contracts against the client's records, and show each mismatch with its number and the exact contract language",
+      "Our forward deployed engineers build, host and run a separate system for each client"
     ]
   },
   {
     company: "VybeOS",
-    position: "Principal ML/AI Engineer",
+    position: "Principal AI/ML Engineer",
     location: "Costa Mesa, CA",
-    duration: "2025 - Present",
-    current: true,
+    duration: "Oct 2025 - Dec 2026",
     website: "https://www.vybeos.co",
     highlights: [
       "Principal engineer through VybeOS's growth from zero to $14M in revenue — the ML systems turning a brand's voice, visual identity, and performance data into on-brand content generation across every channel",
@@ -40,20 +39,10 @@ const experiences: ExperienceItem[] = [
     ]
   },
   {
-    company: "Zipd",
-    position: "Founder",
-    location: "Orange County, CA",
-    duration: "2025 - 2026",
-    highlights: [
-      "Took an applied-AI product from concept to production single-handedly — full product, ML stack, and cloud infrastructure shipped and operated end to end on GCP",
-      "Wound down operations in 2026 to focus on WYEA"
-    ]
-  },
-  {
-    company: "Autopilot Investments",
-    position: "Senior Software Engineer (ML/InfoSec/Performance Calculation Services)",
+    company: "Autopilot",
+    position: "Senior Software Engineer",
     location: "Irvine, CA",
-    duration: "2025 - 2026",
+    duration: "Apr 2025 - Oct 2025",
     website: "https://joinautopilot.com",
     highlights: [
       "Core engineer through Autopilot's growth from a $20M to a $100M valuation — owned the performance analytics infrastructure serving every investment product with real-time metrics and dynamic rebalancing",
@@ -63,10 +52,10 @@ const experiences: ExperienceItem[] = [
     ]
   },
   {
-    company: "Real Hire, Inc",
-    position: "CTO & Co-Founder",
-    location: "Miami, FL",
-    duration: "2023 - 2025",
+    company: "Real Hire, Inc.",
+    position: "Founding Engineer",
+    location: "Charlotte, NC",
+    duration: "Dec 2023 - Apr 2025",
     website: "https://realhire.com",
     highlights: [
       "Led development of recruiting SaaS platform scaling to 10,000+ users and securing $300K in Seed funding",
@@ -77,9 +66,9 @@ const experiences: ExperienceItem[] = [
   },
   {
     company: "Wells Fargo",
-    position: "Machine Learning Engineer",
+    position: "ML Engineer",
     location: "Charlotte, NC",
-    duration: "2021 - 2023",
+    duration: "Aug 2022 - Sep 2023",
     highlights: [
       "Developed PyTorch ML framework for generative AI models supporting 100+ developers",
       "Designed ML algorithms reducing annual loan collection losses by $3M with 20% accuracy increase",

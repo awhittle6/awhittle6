@@ -61,9 +61,7 @@ const Hero = () => {
         transition={{ duration: 0.6, delay: 1.3 }}
         className="flex items-center gap-2 px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-xs md:text-sm text-white/60 tracking-wide"
       >
-        <span className="text-white/90">Co-Founder @ WYEA</span>
-        <span className="text-white/30">·</span>
-        <span className="text-white/90">Principal ML/AI @ VybeOS</span>
+        <span className="text-white/90">CEO &amp; Co-Founder @ WYEA</span>
       </motion.div>
     </div>
   );

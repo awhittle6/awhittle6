@@ -19,7 +19,7 @@ const figtree = Figtree({
 export const metadata: Metadata = {
   title: 'Anderson Whittle — Founder & Engineer',
   description:
-    'Founder & Engineer building AI you can trust — WYEA · VybeOS. Grounded, verifiable systems for legal practices and modern brands.',
+    'Anderson Whittle is the CEO and co-founder of WYEA, which checks reinsurance and MGA contracts against the client\'s records for fronting carriers, reinsurers, MGAs and program administrators.',
 };
 
 interface RootLayoutProps {
