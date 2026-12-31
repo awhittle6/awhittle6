@@ -33,7 +33,7 @@ const experiences: ExperienceItem[] = [
     duration: "Oct 2025 - Dec 2026",
     website: "https://www.vybeos.co",
     highlights: [
-      "Principal engineer through VybeOS's growth from zero to $14M in revenue — the ML systems turning a brand's voice, visual identity, and performance data into on-brand content generation across every channel",
+      "Principal engineer through VybeOS's growth from launch to a $14M valuation — the ML systems turning a brand's voice, visual identity, and performance data into on-brand content generation across every channel",
       "Built the brand-memory infrastructure that keeps generated content in-voice and on-identity, so brands scale output without diluting what makes them recognizable",
       "Closed the loop between creative and results: analytics pipelines feed campaign performance back into generation, so every asset produced is informed by what actually converted"
     ]
